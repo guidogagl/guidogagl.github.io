@@ -1,32 +1,33 @@
 cv:
   name: Guido Gagliardi
-  label: Post-Doctoral Researcher — ESAT-STADIUS, KU Leuven
-  email: guido.gagliardi@kuleuven.be
-  location: Leuven, Belgium
+  label: Young Research Group Leader, Medical AI, Johannes Kepler University Linz
+  email: guido.gagliardi@jku.at
+  location: Linz, Austria
   image: ""
   summary: >
     Explainable AI for clinical neurophysiology. Dual PhD with honors (KU Leuven; Universities of
-    Florence, Siena and Pisa, 2026). FWO Strategic Basic Research fellow. Author of PhysioEx and
-    ProtoSleepNet. Italian nationality.
+    Florence, Siena and Pisa, 2026). Author of PhysioEx and ProtoSleepNet. Italian nationality.
 
   social_networks:
     - network: GitHub
       username: guidogagl
+    - network: LinkedIn
+      username: guido-gagliardi-5764b6121
 
   sections:
     Education:
-      - institution: KU Leuven — Arenberg Doctoral School, Faculty of Engineering Science
+      - institution: KU Leuven, Arenberg Doctoral School, Faculty of Engineering Science
         location: Leuven, Belgium
         url: https://www.kuleuven.be/
-        area: Engineering Science — Explainable Artificial Intelligence
+        area: Engineering Science, Explainable Artificial Intelligence
         studyType: PhD, with honors
         start_date: 2021-11
         end_date: 2026-05
         highlights:
           - "Thesis: *Explainable Artificial Intelligence: from Model-based to Knowledge-driven Understanding*. Supervisor: Prof. Maarten De Vos."
-          - "Defended 27 May 2026 before a joint jury, as a dual degree with the Italian programme below."
+          - "Defended 28 May 2026 before a joint jury, as a dual degree with the Italian programme below."
 
-      - institution: Universities of Florence, Siena and Pisa — joint programme
+      - institution: Universities of Florence, Siena and Pisa, joint programme
         location: Florence, Italy
         area: Smart Computing
         studyType: PhD, with honors
@@ -55,10 +56,23 @@ cv:
           - "Graduated 105/110."
 
     Experience:
-      - company: KU Leuven — ESAT, STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics
+      - company: Johannes Kepler University Linz, Faculty of Medicine, KFI MAI
+        position: Young Research Group Leader, Medical AI
+        location: Linz, Austria
+        start_date: 2026-11
+        summary: Leads a young research group on explainable medical AI and is building the XMAI Lab.
+
+      - company: KU Leuven, ESAT-STADIUS
+        position: Affiliated Researcher
+        location: Leuven, Belgium
+        start_date: 2026-11
+        summary: Free researcher in the group of Prof. Maarten De Vos; ongoing collaborations and co-supervision.
+
+      - company: KU Leuven, ESAT-STADIUS
         position: Post-Doctoral Researcher
         location: Leuven, Belgium
         start_date: 2026-06
+        end_date: 2026-10
         summary: Explainable deep learning for physiological signals, in the group of Prof. Maarten De Vos.
         highlights:
           - Foundation models for clinical EEG and semantic embeddings for neurophysiological signals.
@@ -73,7 +87,7 @@ cv:
         highlights:
           - Attribution methods for time-frequency data; the Spectral Gradients line of work.
 
-      - company: KU Leuven — ESAT, STADIUS
+      - company: KU Leuven, ESAT, STADIUS
         position: Doctoral Researcher (FWO SBO Fellow)
         location: Leuven, Belgium
         start_date: 2021-11
@@ -86,15 +100,15 @@ cv:
           three national and European supercomputers.
       - bullet: >
           **FWO Strategic Basic Research Fellowship** (mandate 1SH4Z24N), Research Foundation
-          Flanders — approximately €131,000, 2023–. Personal four-year fellowship; success rate
+          Flanders, approximately €131,000, 2023–. Personal four-year fellowship; success rate
           below 20%.
       - bullet: >
           **FWO Travel Grant for a Long Research Stay Abroad** (mandate V458425N), Research
-          Foundation Flanders — €9,900, 2025. Funded the research stay at Fraunhofer HHI, Berlin.
+          Foundation Flanders, €9,900, 2025. Funded the research stay at Fraunhofer HHI, Berlin.
       - bullet: >
-          **Pegaso Scholarship**, Regione Toscana (Giovanisì) — €61,300, 2021–2023.
+          **Pegaso Scholarship**, Regione Toscana (Giovanisì), €61,300, 2021–2023.
       - bullet: >
-          **Compute allocations**: VSC (Flanders), LUMI (EuroHPC JU) and Leonardo/CINECA — all
+          **Compute allocations**: VSC (Flanders), LUMI (EuroHPC JU) and Leonardo/CINECA, all
           competitively allocated.
       - bullet: >
           **Project participation**: EXPERIENCE (EU H2020, no. 101017727); FAIR Spoke 1
@@ -121,17 +135,17 @@ cv:
 
     Teaching:
       - bullet: >
-          **Guest Lecturer** — *Explainable and Trustworthy Artificial Intelligence*, Ghent
+          **Guest Lecturer**, *Explainable and Trustworthy Artificial Intelligence*, Ghent
           University (UGain / VAIA professional course), 2026. Coordinated by Prof. Dr. Femke
           De Backere. Contributed lectures on explainability and interpretability techniques.
       - bullet: >
-          **Teaching Assistant** — *Biomedical Signal Processing*, KU Leuven, 2021–2026. M.Sc.
+          **Teaching Assistant**, *Biomedical Signal Processing*, KU Leuven, 2021–2026. M.Sc.
           programmes in Biomedical Engineering and Electrical Engineering: exercise sessions,
           student support and grading.
 
     Supervision:
       - bullet: >
-          **12 M.Sc. theses** supervised at the University of Pisa, 2022–2026 — 10 as principal
+          **12 M.Sc. theses** supervised at the University of Pisa, 2022–2026, 10 as principal
           advisor (*relatore*), one as co-advisor, one as tutor, with Prof. M. G. C. A. Cimino and
           Prof. A. L. Alfeo. Day-to-day supervision (problem definition, method, experiments and
           writing) was mine; Cimino and Alfeo were the formal supervisors.
@@ -150,27 +164,17 @@ cv:
       - bullet: >
           Member of the **Sleep Revolution** network (Horizon 2020, grant agreement 965417).
 
-    Collaborations:
-      - bullet: "**Fraunhofer HHI, Berlin** — Prof. W. Samek: attribution methods for time–frequency data."
-      - bullet: >
-          **Technion** and **Universidade Federal de Minas Gerais** — Prof. J. A. Behar and
-          Prof. A. L. P. Ribeiro: cross-cohort generalisation in physiological time series.
-      - bullet: "**University of Copenhagen** — Prof. B. R. Kornum: narcoleptic mouse models."
-      - bullet: >
-          **Aarhus University, Center for Ear-EEG** — J. Strøm: Alzheimer's disease and REM Sleep
-          Behaviour Disorder.
-      - bullet: "**University of Valladolid** — Dr. J. Jiménez-García: paediatric sleep apnoea."
-
     Software:
       - bullet: >
-          **[PhysioEx](/software/)** — PyTorch library for explainable modelling of physiological
+          **[PhysioEx](/software/)**: PyTorch library for explainable modelling of physiological
           signals; 12 clinical cohorts behind one interface. Published in *Physiological
           Measurement* (2025); on PyPI.
       - bullet: >
-          **[ProtoSleepNet](/software/)** — prototype-based interpretable sleep staging across 11
-          polysomnography datasets and 12,317 subjects, with a live explainability demo.
+          **[ProtoSleepNet](/software/)**: prototype-based interpretable sleep staging across 11
+          polysomnography datasets and 12,317 subjects, with a live explainability demo. Published in
+          *npj Digital Medicine* (2026).
       - bullet: >
-          **[Spectral Gradients](/software/)** — disentangled time–frequency attributions
+          **[Spectral Gradients](/software/)**: disentangled time–frequency attributions
           (submitted to *Pattern Recognition*, with Prof. W. Samek); code and per-sample
           results on Zenodo.
 

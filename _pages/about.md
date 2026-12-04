@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: Post-Doctoral Researcher · <a href='https://www.esat.kuleuven.be/stadius/'>STADIUS</a>, ESAT, KU Leuven
+subtitle: Young Research Group Leader, Medical AI · <a href='https://www.jku.at/'>Johannes Kepler University Linz</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>ESAT–STADIUS, KU Leuven</p>
-    <p>Kasteelpark Arenberg 10</p>
-    <p>3001 Leuven, Belgium</p>
+    <p>KFI MAI, Faculty of Medicine</p>
+    <p>Johannes Kepler University Linz</p>
+    <p>Linz, Austria</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,49 +27,57 @@ latest_posts:
   limit: 3
 ---
 
-I build deep learning models for clinical neurophysiology that explain their own decisions — so
-clinicians can audit them, and so their explanations can teach us something new about disease.
+<style>@media (min-width: 576px) { .profile { margin-top: -4rem; } }</style>
 
-I am a post-doctoral researcher at [STADIUS](https://www.esat.kuleuven.be/stadius/), KU Leuven, in
-the group of Prof. Maarten De Vos, where I work on explainable deep learning for physiological
-signals. I hold a dual PhD with honors from KU Leuven and the Italian universities of Florence,
-Siena and Pisa, defended in May 2026. Before starting the postdoc I spent six months at
-[Fraunhofer HHI](https://www.hhi.fraunhofer.de/) in Berlin with Prof. Wojciech Samek's AI
-department, working on attribution methods for time–frequency data.
+I build deep learning models for clinical neurophysiology that explain their own decisions, so that
+clinicians can audit them and so that the explanations can tell us something new about disease.
 
-My work is built around a single question: when a model reads a clinical signal well, what does it
-know that we do not? I develop methods that make that knowledge legible — prototypes, concept-based
-explanations, spectral attributions — and validate them against clinical guidelines and against
-disease. Most of it ships as open-source software: [PhysioEx](/software/) and
-[ProtoSleepNet](/software/) are the libraries my papers are built on, and they are what anyone
-else needs to reproduce or extend the results.
+I lead the Medical AI young research group at the KFI MAI, Johannes Kepler University Linz, and I
+remain an affiliated researcher at [ESAT-STADIUS](https://www.esat.kuleuven.be/stadius/), KU Leuven,
+with Prof. Maarten De Vos. I hold a dual PhD with honors from KU Leuven and the Universities of
+Florence, Siena and Pisa (May 2026). Before that I spent six months at
+[Fraunhofer HHI](https://www.hhi.fraunhofer.de/) in Berlin, in Prof. Wojciech Samek's department,
+working on attributions for time–frequency data.
 
----
+<div class="d-flex align-items-center mt-4" style="clear: both;">
+<div class="flex-shrink-0" style="margin-right: 1.5rem;">
+<a href="https://github.com/xmai-lab"><img src="/assets/img/logos/xmai.png" alt="XMAI Lab logo" width="96" height="96"></a>
+</div>
+<div class="flex-grow-1" markdown="1">
+#### XMAI Lab
+
+I am building **XMAI** (eXplainable Medical AI), a research group on explainable AI for biosignals
+and clinical medicine, shared between MLPI (University of Pisa), KFI MAI (JKU Linz) and
+ESAT-STADIUS (KU Leuven). Code and projects on [GitHub](https://github.com/xmai-lab).
+</div>
+</div>
+
+<div class="d-flex align-items-center mt-4">
+<div class="flex-shrink-0" style="margin-right: 1.5rem;">
+<a href="/software/"><img src="/assets/img/logos/physioex.png" alt="PhysioEx logo" width="96" height="96" class="rounded-circle"></a>
+</div>
+<div class="flex-grow-1" markdown="1">
+#### PhysioEx
+
+The open-source PyTorch library my papers are built on: 12 clinical cohorts behind one
+interface, staging models, pretrained encoders and explainability methods, released on PyPI.
+ProtoSleepNet and Spectral Gradients ship on top of it.
+[Docs](https://guidogagl.github.io/physioex/) · [GitHub](https://github.com/guidogagl/physioex)
+</div>
+</div>
+
+<div class="mt-4"></div>
 
 #### Research directions
 
-**Trustworthiness.** Measuring performance beyond task accuracy: explaining the decision process,
-quantifying uncertainty so a model can abstain when the evidence is weak, and validating against
-clinical guidelines such as the AASM scoring manual.
-<br>→ [Read more](/research/#trustworthiness)
+**Trustworthiness.** Explaining the decision process, quantifying uncertainty so that a model can
+abstain when the evidence is weak, and validating against clinical guidelines such as the AASM
+scoring manual.
 
-**Knowledge discovery.** Using AI not as an automation tool but as a scientific instrument — finding
-correlations in clinical data that were not known beforehand, and turning their explanation into
-domain knowledge about disease mechanisms.
-<br>→ [Read more](/research/#knowledge-discovery)
+**Knowledge discovery.** Treating a well-performing model as a scientific instrument: its
+explanations point to patterns in clinical data that were not known before, which can then be
+tested as disease markers.
 
-**Foundation models and agentic AI.** Engineering foundation models for neurophysiological signals
-with semantic embeddings, and agentic systems that ground language-model reasoning in verifiable
-clinical knowledge through retrieval.
-<br>→ [Read more](/research/#foundation-models)
-
----
-
-#### Currently
-
-Extending prototype-based sleep analysis to narcoleptic mouse models with Prof. B. R. Kornum
-(University of Copenhagen), and to Alzheimer's disease and REM Sleep Behaviour Disorder with the
-Center for Ear-EEG (Aarhus University). *Spectral Gradients*, on disentangled time–frequency
-attributions, is under review at *Pattern Recognition* with Prof. W. Samek.
-
-**I am looking for tenure-track and junior-professor positions in Europe starting 2027.**
+**Foundation models and agentic AI.** Foundation models for neurophysiological signals, and agentic
+systems that ground language-model reasoning in clinical knowledge retrieved from verifiable
+sources.
