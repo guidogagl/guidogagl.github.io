@@ -1,0 +1,55 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/* Dark theme in the palette of the home windows (github.com/guidogagl/guidogagl, scripts/kit.py). */
+html[data-theme="dark"] {
+  --global-bg-color: #0d1117;
+  --global-code-bg-color: #161b22;
+  --global-text-color: #e6edf3;
+  --global-text-color-light: #8b949e;
+  --global-theme-color: #c297ff;
+  --global-hover-color: #d8bcff;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #161b22;
+  --global-footer-text-color: #8b949e;
+  --global-footer-link-color: #e6edf3;
+  --global-distill-app-color: #e6edf3;
+  --global-divider-color: #262c36;
+  --global-card-bg-color: #161b22;
+  --global-back-to-top-bg-color: rgba(194, 151, 255, 0.25);
+  --global-back-to-top-text-color: #e6edf3;
+  --global-newsletter-bg-color: #161b22;
+  --global-newsletter-text-color: #e6edf3;
+}
+html[data-theme="dark"] .navbar { border-bottom: 1px solid #262c36; }

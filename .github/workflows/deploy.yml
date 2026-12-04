@@ -74,6 +74,7 @@ jobs:
           if git clone -q --depth 1 -b output https://github.com/guidogagl/guidogagl.git /tmp/profile; then
             rm -rf assets/img/sleep && mkdir -p assets/img/sleep
             cp -r /tmp/profile/* assets/img/sleep/ && rm -rf assets/img/sleep/site
+            cp /tmp/profile/site/hero.svg /tmp/profile/site/hero-mobile.svg assets/img/sleep/  # hero with photo
             cp /tmp/profile/site/home.html _includes/home.html
           else
             echo "profile output branch not reachable: keeping the committed copies"
