@@ -27,6 +27,8 @@ latest_posts:
   limit: 3
 ---
 
+<style>@media (min-width: 576px) { .profile { margin-top: -4rem; } }</style>
+
 I build deep learning models for clinical neurophysiology that explain their own decisions, so that
 clinicians can audit them and so that the explanations can tell us something new about disease.
 
