@@ -27,7 +27,13 @@ latest_posts:
   limit: 3
 ---
 
-<style>@media (min-width: 576px) { .profile { margin-top: -4rem; } }</style>
+<style>
+@media (min-width: 576px) { .profile { margin-top: -4rem; } }
+.sleep-strip { clear: both; display: block; width: 100%; height: auto; margin: 1.5rem 0 0.5rem; }
+.sleep-card { border: 1px solid var(--global-divider-color); border-radius: 14px;
+  padding: 1rem 1.25rem; background: var(--global-card-bg-color); }
+.sleep-card h4 { margin-top: 0; }
+</style>
 
 I build deep learning models for clinical neurophysiology that explain their own decisions, so that
 clinicians can audit them and so that the explanations can tell us something new about disease.
@@ -39,7 +45,9 @@ Florence, Siena and Pisa (May 2026). Before that I spent six months at
 [Fraunhofer HHI](https://www.hhi.fraunhofer.de/) in Berlin, in Prof. Wojciech Samek's department,
 working on attributions for time–frequency data.
 
-<div class="d-flex align-items-center mt-4" style="clear: both;">
+<img class="sleep-strip" src="/assets/img/sleep/site-strip.svg" alt="Synthetic EEG that changes with the sleep stage">
+
+<div class="d-flex align-items-center mt-3 sleep-card">
 <div class="flex-shrink-0" style="margin-right: 1.5rem;">
 <a href="https://github.com/xmai-lab"><img src="/assets/img/logos/xmai.png" alt="XMAI Lab logo" width="96" height="96"></a>
 </div>
@@ -52,7 +60,7 @@ ESAT-STADIUS (KU Leuven). Code and projects on [GitHub](https://github.com/xmai-
 </div>
 </div>
 
-<div class="d-flex align-items-center mt-4">
+<div class="d-flex align-items-center mt-3 sleep-card">
 <div class="flex-shrink-0" style="margin-right: 1.5rem;">
 <a href="/software/"><img src="/assets/img/logos/physioex.png" alt="PhysioEx logo" width="96" height="96" class="rounded-circle"></a>
 </div>
