@@ -7,8 +7,6 @@ nav: true
 nav_order: 4
 ---
 
-<img src="/assets/img/sleep/activity.svg" alt="GitHub activity of the last year, scored like a night" style="width:100%;height:auto;margin-bottom:1.5rem;">
-
 ## PhysioEx <small>*physiological signal explainer*</small>
 
 {% include figure.liquid loading="eager" path="assets/img/projects/physioex.jpg" class="img-fluid rounded z-depth-1" %}

@@ -56,6 +56,8 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  schedule:
+    - cron: "53 4 * * *" # after the profile build (04:23): picks up fresh home blocks
 
 permissions:
   contents: write
@@ -67,6 +69,15 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+      - name: Fetch home blocks from the profile build 🌙
+        run: |
+          if git clone -q --depth 1 -b output https://github.com/guidogagl/guidogagl.git /tmp/profile; then
+            rm -rf assets/img/sleep && mkdir -p assets/img/sleep
+            cp -r /tmp/profile/* assets/img/sleep/ && rm -rf assets/img/sleep/site
+            cp /tmp/profile/site/home.html _includes/home.html
+          else
+            echo "profile output branch not reachable: keeping the committed copies"
+          fi
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
