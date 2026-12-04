@@ -37,14 +37,34 @@ Florence, Siena and Pisa (May 2026). Before that I spent six months at
 [Fraunhofer HHI](https://www.hhi.fraunhofer.de/) in Berlin, in Prof. Wojciech Samek's department,
 working on attributions for time–frequency data.
 
-The methods ship as open-source software: [PhysioEx](/software/) and [ProtoSleepNet](/software/)
-are the libraries my papers are built on.
-
+<div class="d-flex align-items-center mt-4" style="clear: both;">
+<div class="flex-shrink-0" style="margin-right: 1.5rem;">
+<a href="https://github.com/xmai-lab"><img src="/assets/img/logos/xmai.png" alt="XMAI Lab logo" width="96" height="96"></a>
+</div>
+<div class="flex-grow-1" markdown="1">
 #### XMAI Lab
 
 I am building **XMAI** (eXplainable Medical AI), a research group on explainable AI for biosignals
 and clinical medicine, shared between MLPI (University of Pisa), KFI MAI (JKU Linz) and
-ESAT-STADIUS (KU Leuven). Its code lives on GitHub at [xmai-lab](https://github.com/xmai-lab).
+ESAT-STADIUS (KU Leuven). Code and projects on [GitHub](https://github.com/xmai-lab).
+</div>
+</div>
+
+<div class="d-flex align-items-center mt-4">
+<div class="flex-shrink-0" style="margin-right: 1.5rem;">
+<a href="/software/"><img src="/assets/img/logos/physioex.png" alt="PhysioEx logo" width="96" height="96" class="rounded-circle"></a>
+</div>
+<div class="flex-grow-1" markdown="1">
+#### PhysioEx
+
+The open-source PyTorch library my papers are built on: 12 clinical cohorts behind one
+interface, staging models, pretrained encoders and explainability methods, released on PyPI.
+ProtoSleepNet and Spectral Gradients ship on top of it.
+[Docs](https://guidogagl.github.io/physioex/) · [GitHub](https://github.com/guidogagl/physioex)
+</div>
+</div>
+
+<div class="mt-4"></div>
 
 #### Research directions
 
