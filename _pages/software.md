@@ -7,7 +7,7 @@ nav: true
 nav_order: 4
 ---
 
-<img src="/assets/img/sleep/activity.svg" alt="GitHub activity of the last year drawn as a hypnogram" style="width:100%;height:auto;margin-bottom:1.5rem;">
+<img src="/assets/img/sleep/activity.svg" alt="GitHub activity of the last year, scored like a night" style="width:100%;height:auto;margin-bottom:1.5rem;">
 
 ## PhysioEx <small>*physiological signal explainer*</small>
 

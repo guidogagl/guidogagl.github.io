@@ -45,7 +45,7 @@ Florence, Siena and Pisa (May 2026). Before that I spent six months at
 [Fraunhofer HHI](https://www.hhi.fraunhofer.de/) in Berlin, in Prof. Wojciech Samek's department,
 working on attributions for time–frequency data.
 
-<img class="sleep-strip" src="/assets/img/sleep/site-strip.svg" alt="Synthetic EEG that changes with the sleep stage">
+<img class="sleep-strip" src="/assets/img/sleep/site-strip.svg" alt="ProtoSleepNet explains four synthetic EEG epochs: evidence on the trace, matched prototype, AASM rule">
 
 <div class="d-flex align-items-center mt-3 sleep-card">
 <div class="flex-shrink-0" style="margin-right: 1.5rem;">
